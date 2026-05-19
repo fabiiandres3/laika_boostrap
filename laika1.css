@@ -1,0 +1,38 @@
+body {
+    height: 100vh;
+}
+
+.miContainer {
+    margin: 0 2.5%;
+    height: 100%;
+}
+
+.contenedor-cards {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+}
+
+.card-custom {
+    width: 240px;
+    height: 200px;
+    background-color: white;
+    border-radius: 5px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-card {
+    width: 75%;
+    height: 75%;
+    object-fit: contain;
+}
+
+
+h1 {
+    color: black;
+}
